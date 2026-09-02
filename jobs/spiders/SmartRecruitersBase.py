@@ -16,7 +16,7 @@ class SmartRecruitersBase(scrapy.Spider):
         data = response.json()
         postings = data.get("content", [])
 
-        # Debug log to verify payload structure
+        
         self.logger.info(f"===> API RESPONSE KEYS: {list(data.keys())}")
         self.logger.info(f"===> TOTAL POSTINGS RETURNED: {len(postings)}")
 
